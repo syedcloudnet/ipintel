@@ -11,7 +11,7 @@ from .models import IPRecord
 from .provider import IpWhoIsProvider, ProviderError
 from .validation import normalize_public_ip
 
-FIELDS = ["ip_address", "country_code", "region_code", "asn", "isp", "organization", "country", "region", "city", "domain"]
+FIELDS = ["ip_address", "country_code", "region_code", "asn", "isp", "organization", "country", "region", "city", "domain", "error", "cached"]
 
 
 def build_parser() -> argparse.ArgumentParser:
